@@ -22,21 +22,21 @@ export async function generateMetadata(): Promise<Metadata> {
   const baseUrl = new URL(`${protocol}://${host}`);
 
   return {
-    title: "Atelier Atlas Voyages",
+    title: "Cult Travels | Luxury Wine Tourism",
     description:
-      "Agence de voyages sur-mesure pour itineraires elegants, immersifs et parfaitement orchestres.",
+      "Curated wine experiences, luxury travel planning, and expert-led wine journeys in Bordeaux and beyond.",
     metadataBase: baseUrl,
     openGraph: {
-      title: "Atelier Atlas Voyages",
+      title: "Cult Travels | Luxury Wine Tourism",
       description:
-        "Des voyages cousus main pour celles et ceux qui veulent ressentir un lieu avant de le cocher.",
+        "Curated wine experiences and complete travel services in one place -- organized, seamless, and thoughtfully planned.",
       images: ["/og.png"],
     },
     twitter: {
       card: "summary_large_image",
-      title: "Atelier Atlas Voyages",
+      title: "Cult Travels | Luxury Wine Tourism",
       description:
-        "Des voyages cousus main pour celles et ceux qui veulent ressentir un lieu avant de le cocher.",
+        "Curated wine experiences and complete travel services in one place -- organized, seamless, and thoughtfully planned.",
       images: ["/og.png"],
     },
     icons: {

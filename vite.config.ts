@@ -1,12 +1,40 @@
+import { readFileSync } from "node:fs";
 import vinext from "vinext";
 import { defineConfig } from "vite";
 import hostingConfig from "./.openai/hosting.json";
 import { sites } from "./build/sites-vite-plugin";
 
-const SITE_CREATOR_PLACEHOLDER_DATABASE_ID =
-  "00000000-0000-4000-8000-000000000000";
-
 const { d1, r2 } = hostingConfig;
+
+type WranglerD1Binding = {
+  binding?: string;
+  database_name?: string;
+  database_id?: string;
+  preview_database_id?: string;
+  remote?: boolean;
+};
+
+function getWranglerD1Binding(bindingName: string | null) {
+  if (!bindingName) {
+    return null;
+  }
+
+  try {
+    const rawConfig = readFileSync(new URL("./wrangler.jsonc", import.meta.url), "utf8");
+    const normalized = rawConfig
+      .replace(/\/\*[\s\S]*?\*\//g, "")
+      .replace(/^\s*\/\/.*$/gm, "");
+    const parsed = JSON.parse(normalized) as {
+      d1_databases?: WranglerD1Binding[];
+    };
+
+    return parsed.d1_databases?.find((entry) => entry.binding === bindingName) ?? null;
+  } catch {
+    return null;
+  }
+}
+
+const configuredD1 = getWranglerD1Binding(d1);
 
 // macOS Seatbelt blocks FSEvents, so Codex previews need polling for HMR.
 const isCodexSeatbeltSandbox = process.env.CODEX_SANDBOX === "seatbelt";
@@ -18,8 +46,11 @@ const localBindingConfig = {
     ? [
         {
           binding: d1,
-          database_name: "site-creator-d1",
-          database_id: SITE_CREATOR_PLACEHOLDER_DATABASE_ID,
+          database_name: configuredD1?.database_name ?? "cult-travels-db",
+          database_id: configuredD1?.database_id ?? "2acac595-2b2a-4561-b92d-2384abcbc237",
+          preview_database_id:
+            configuredD1?.preview_database_id ?? configuredD1?.database_id ?? "2acac595-2b2a-4561-b92d-2384abcbc237",
+          remote: configuredD1?.remote ?? true,
         },
       ]
     : [],

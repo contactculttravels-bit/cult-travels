@@ -1,0 +1,14 @@
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "cult-travels",
+  "compatibility_date": "2026-08-12",
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "cult-travels-db",
+      "database_id": "2acac595-2b2a-4561-b92d-2384abcbc237",
+      "migrations_dir": "drizzle",
+      "remote": true
+    }
+  ]
+}
