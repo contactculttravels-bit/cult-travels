@@ -1,24 +1,24 @@
 INSERT OR IGNORE INTO users (
   id, full_name, email, role, status, last_login_at, created_at, updated_at
 ) VALUES
-  (1, 'Admin User', 'admin@culttravels.com', 'admin', 'active', '2026-08-12T08:30:00Z', '2026-08-10T09:00:00Z', '2026-08-12T08:30:00Z'),
-  (2, 'Sophie Laurent', 'sophie@culttravels.com', 'operations', 'active', '2026-08-12T08:10:00Z', '2026-08-09T09:20:00Z', '2026-08-12T08:10:00Z'),
-  (3, 'Julien Mercier', 'julien@culttravels.com', 'curator_manager', 'active', '2026-08-12T07:55:00Z', '2026-08-08T11:00:00Z', '2026-08-12T07:55:00Z');
+  (1, 'Admin User', 'admin@example.test', 'admin', 'active', '2026-08-12T08:30:00Z', '2026-08-10T09:00:00Z', '2026-08-12T08:30:00Z'),
+  (2, 'Avery Martin', 'operations@example.test', 'operations', 'active', '2026-08-12T08:10:00Z', '2026-08-09T09:20:00Z', '2026-08-12T08:10:00Z'),
+  (3, 'Jordan Blake', 'curators@example.test', 'curator_manager', 'active', '2026-08-12T07:55:00Z', '2026-08-08T11:00:00Z', '2026-08-12T07:55:00Z');
 
 INSERT OR IGNORE INTO clients (
   id, first_name, last_name, email, phone, country, city, preferred_language, traveler_profile, notes, created_at, updated_at
 ) VALUES
-  (1, 'Charlotte', 'Dupont', 'charlotte.dupont@example.com', '+33 6 44 11 22 33', 'France', 'Paris', 'fr', 'couple', 'Returning high-value client interested in private cellar access.', '2026-08-02T10:30:00Z', '2026-08-11T09:40:00Z'),
-  (2, 'Michael', 'Harrington', 'michael.harrington@example.com', '+44 7700 900123', 'United Kingdom', 'London', 'en', 'collector', 'Interested in investment-grade Bordeaux and rare library vintages.', '2026-08-03T12:10:00Z', '2026-08-11T11:25:00Z'),
-  (3, 'Sofia', 'Bellini', 'sofia.bellini@example.com', '+39 348 555 2048', 'Italy', 'Milan', 'it', 'family', 'Prefers boutique hotels and culinary experiences for small groups.', '2026-08-04T08:50:00Z', '2026-08-10T16:00:00Z'),
-  (4, 'Daniel', 'Foster', 'daniel.foster@example.com', '+1 415 555 0198', 'United States', 'San Francisco', 'en', 'couple', 'Looking for anniversary travel in Burgundy with helicopter transfer.', '2026-08-05T14:45:00Z', '2026-08-11T15:15:00Z');
+  (1, 'Elena', 'Mercer', 'elena.mercer@example.test', '+33 555 0101', 'France', 'Paris', 'fr', 'couple', 'Fictional sample client interested in private cellar access.', '2026-08-02T10:30:00Z', '2026-08-11T09:40:00Z'),
+  (2, 'Noah', 'Sterling', 'noah.sterling@example.test', '+44 555 0102', 'United Kingdom', 'London', 'en', 'collector', 'Fictional sample client focused on collector experiences.', '2026-08-03T12:10:00Z', '2026-08-11T11:25:00Z'),
+  (3, 'Luca', 'Rossi', 'luca.rossi@example.test', '+39 555 0103', 'Italy', 'Milan', 'it', 'family', 'Fictional sample client preferring boutique hotels and culinary stops.', '2026-08-04T08:50:00Z', '2026-08-10T16:00:00Z'),
+  (4, 'Maya', 'Foster', 'maya.foster@example.test', '+1 555 0104', 'United States', 'San Francisco', 'en', 'couple', 'Fictional sample client planning an anniversary trip in Burgundy.', '2026-08-05T14:45:00Z', '2026-08-11T15:15:00Z');
 
 INSERT OR IGNORE INTO curators (
   id, user_id, full_name, email, phone, base_location, country, specialties, short_bio, avatar_url, status, created_at, updated_at
 ) VALUES
-  (1, 3, 'Isabelle Moreau', 'isabelle@culttravels.com', '+33 5 56 12 30 10', 'Bordeaux', 'France', 'Bordeaux wines, first growth estates, private tastings', 'Native Bordelaise curator with deep access to family-owned chateaux and private dining experiences.', '/photos%20cult%20travels/bordeaux.jpg', 'active', '2026-08-01T09:00:00Z', '2026-08-12T07:00:00Z'),
-  (2, NULL, 'Marco Bellini', 'marco@culttravels.com', '+39 055 123 4567', 'Greve in Chianti', 'Italy', 'Tuscan wines, olive oil estates, countryside villas', 'Fifth-generation Tuscan winemaker curating immersive journeys across Chianti and Montalcino.', '/photos%20cult%20travels/tuscany.jpg', 'active', '2026-08-01T09:15:00Z', '2026-08-11T17:00:00Z'),
-  (3, NULL, 'Claire Dubois', 'claire@culttravels.com', '+33 3 80 45 21 98', 'Beaune', 'France', 'Burgundy wines, terroir science, private domaines', 'Wine educator and terroir specialist focused on rare Burgundy experiences and educational travel.', '/photos%20cult%20travels/burgundy.jpg', 'active', '2026-08-01T09:30:00Z', '2026-08-10T18:10:00Z');
+  (1, 3, 'Camille Arden', 'camille.arden@example.test', '+33 555 0201', 'Bordeaux', 'France', 'Bordeaux wines, first growth estates, private tastings', 'Fictional curator profile for Bordeaux tasting and dining experiences.', '/photos%20cult%20travels/bordeaux.jpg', 'active', '2026-08-01T09:00:00Z', '2026-08-12T07:00:00Z'),
+  (2, NULL, 'Matteo Bell', 'matteo.bell@example.test', '+39 555 0202', 'Greve in Chianti', 'Italy', 'Tuscan wines, olive oil estates, countryside villas', 'Fictional curator profile for Tuscan countryside itineraries.', '/photos%20cult%20travels/tuscany.jpg', 'active', '2026-08-01T09:15:00Z', '2026-08-11T17:00:00Z'),
+  (3, NULL, 'Claire Vale', 'claire.vale@example.test', '+33 555 0203', 'Beaune', 'France', 'Burgundy wines, terroir science, private domaines', 'Fictional curator profile for Burgundy education-led journeys.', '/photos%20cult%20travels/burgundy.jpg', 'active', '2026-08-01T09:30:00Z', '2026-08-10T18:10:00Z');
 
 INSERT OR IGNORE INTO destinations (
   id, name, slug, country, region, summary, hero_image_url, availability_status, created_at, updated_at
@@ -46,10 +46,10 @@ INSERT OR IGNORE INTO bookings (
 INSERT OR IGNORE INTO booking_travelers (
   id, booking_id, full_name, email, birth_date, passport_country, dietary_notes, is_primary_contact, created_at, updated_at
 ) VALUES
-  (1, 1, 'Charlotte Dupont', 'charlotte.dupont@example.com', '1986-04-18', 'France', 'No dietary restrictions.', 1, '2026-08-06T10:05:00Z', '2026-08-11T09:20:00Z'),
-  (2, 1, 'Pierre Dupont', 'pierre.dupont@example.com', '1984-09-09', 'France', 'Prefers quiet boutique hotels.', 0, '2026-08-06T10:06:00Z', '2026-08-11T09:20:00Z'),
-  (3, 2, 'Michael Harrington', 'michael.harrington@example.com', '1979-02-03', 'United Kingdom', 'Fine with all dietary options.', 1, '2026-08-07T11:35:00Z', '2026-08-11T14:50:00Z'),
-  (4, 3, 'Sofia Bellini', 'sofia.bellini@example.com', '1988-06-27', 'Italy', 'Vegetarian menus preferred.', 1, '2026-08-08T15:15:00Z', '2026-08-12T08:05:00Z');
+  (1, 1, 'Elena Mercer', 'elena.mercer@example.test', '1986-04-18', 'France', 'No dietary restrictions.', 1, '2026-08-06T10:05:00Z', '2026-08-11T09:20:00Z'),
+  (2, 1, 'Leo Mercer', 'leo.mercer@example.test', '1984-09-09', 'France', 'Prefers quiet boutique hotels.', 0, '2026-08-06T10:06:00Z', '2026-08-11T09:20:00Z'),
+  (3, 2, 'Noah Sterling', 'noah.sterling@example.test', '1979-02-03', 'United Kingdom', 'Fine with all dietary options.', 1, '2026-08-07T11:35:00Z', '2026-08-11T14:50:00Z'),
+  (4, 3, 'Luca Rossi', 'luca.rossi@example.test', '1988-06-27', 'Italy', 'Vegetarian menus preferred.', 1, '2026-08-08T15:15:00Z', '2026-08-12T08:05:00Z');
 
 INSERT OR IGNORE INTO inquiries (
   id, client_id, booking_id, assigned_to_user_id, subject, message, channel, status, created_at, updated_at

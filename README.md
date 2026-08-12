@@ -1,8 +1,7 @@
-# vinext-starter
+# Cult Travels
 
-A clean full-stack starter running on
-[vinext](https://github.com/cloudflare/vinext), with optional Cloudflare D1 and
-Drizzle support.
+A premium travel-agency site built with
+[vinext](https://github.com/cloudflare/vinext), Cloudflare D1, and Drizzle.
 
 ## Prerequisites
 
@@ -16,16 +15,25 @@ npm run dev
 npm run build
 ```
 
-This starter does not use `wrangler.jsonc`.
+This project includes a `wrangler.jsonc` file for local D1-aware development.
 
-## Included Shape
+## Project Shape
 
-- edit site code under `app/`
-- `.openai/hosting.json` declares optional Sites D1 and R2 bindings
-- `vite.config.ts` simulates declared bindings for local development
-- `db/schema.ts` starts intentionally empty
-- `examples/d1/` contains an optional D1 example surface
-- `drizzle.config.ts` supports local migration generation when needed
+- public marketing homepage under `app/page.tsx`
+- admin dashboard under `app/admin/`
+- CRUD API routes under `app/api/`
+- Drizzle schema and migrations under `db/` and `drizzle/`
+- local/public-safe Cloudflare placeholders in `.openai/hosting.json` and `wrangler.jsonc`
+
+## Before You Deploy
+
+Replace these placeholders with your own infrastructure values:
+
+- `.openai/hosting.json` → `project_id`
+- `wrangler.jsonc` → `database_id`
+
+The repository intentionally uses public-safe placeholders so it can be shared
+without exposing private Cloudflare resource identifiers.
 
 ## Workspace Auth Headers
 

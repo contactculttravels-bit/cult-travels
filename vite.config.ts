@@ -47,9 +47,9 @@ const localBindingConfig = {
         {
           binding: d1,
           database_name: configuredD1?.database_name ?? "cult-travels-db",
-          database_id: configuredD1?.database_id ?? "2acac595-2b2a-4561-b92d-2384abcbc237",
+          database_id: configuredD1?.database_id ?? "00000000-0000-4000-8000-000000000000",
           preview_database_id:
-            configuredD1?.preview_database_id ?? configuredD1?.database_id ?? "2acac595-2b2a-4561-b92d-2384abcbc237",
+            configuredD1?.preview_database_id ?? configuredD1?.database_id ?? "00000000-0000-4000-8000-000000000000",
           remote: configuredD1?.remote ?? true,
         },
       ]

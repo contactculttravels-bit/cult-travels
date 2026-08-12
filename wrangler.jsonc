@@ -6,7 +6,7 @@
     {
       "binding": "DB",
       "database_name": "cult-travels-db",
-      "database_id": "2acac595-2b2a-4561-b92d-2384abcbc237",
+      "database_id": "replace-with-your-d1-database-id",
       "migrations_dir": "drizzle",
       "remote": true
     }
